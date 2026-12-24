@@ -1,0 +1,257 @@
+{
+  "ws10": {
+    "station": "ws10",
+    "cycles": [
+      "ws10_u123_afternoon",
+      "ws10_u123_morning",
+      "ws10_u124_afternoon",
+      "ws10_u124_morning"
+    ],
+    "loco_mean_pose_only": 67.83,
+    "loco_mean_pose_vmae": 74.01,
+    "loco_mean_dtw_vmae": 58.86,
+    "selected_mode": "pose+videomae",
+    "final_train_acc": 99.52,
+    "checkpoint": "models\\ws10_final_model.pt",
+    "folds": {
+      "pose_only": [
+        {
+          "held_out": "ws10_u123_afternoon",
+          "worker": "U123",
+          "clean_acc": 57.49,
+          "total_time_err_s": -0.6,
+          "op_mae_s": 20.03
+        },
+        {
+          "held_out": "ws10_u123_morning",
+          "worker": "U123",
+          "clean_acc": 87.49,
+          "total_time_err_s": 0.0,
+          "op_mae_s": 8.8
+        },
+        {
+          "held_out": "ws10_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 48.82,
+          "total_time_err_s": 5.6,
+          "op_mae_s": 35.8
+        },
+        {
+          "held_out": "ws10_u124_morning",
+          "worker": "U124",
+          "clean_acc": 77.54,
+          "total_time_err_s": 3.4,
+          "op_mae_s": 11.63
+        }
+      ],
+      "pose_vmae": [
+        {
+          "held_out": "ws10_u123_afternoon",
+          "worker": "U123",
+          "clean_acc": 72.83,
+          "total_time_err_s": 1.4,
+          "op_mae_s": 11.34
+        },
+        {
+          "held_out": "ws10_u123_morning",
+          "worker": "U123",
+          "clean_acc": 77.23,
+          "total_time_err_s": 1.8,
+          "op_mae_s": 18.17
+        },
+        {
+          "held_out": "ws10_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 52.64,
+          "total_time_err_s": -1.6,
+          "op_mae_s": 34.53
+        },
+        {
+          "held_out": "ws10_u124_morning",
+          "worker": "U124",
+          "clean_acc": 93.35,
+          "total_time_err_s": 3.4,
+          "op_mae_s": 2.97
+        }
+      ],
+      "dtw_vmae": [
+        {
+          "held_out": "ws10_u123_afternoon",
+          "worker": "U123",
+          "clean_acc": 55.37,
+          "total_time_err_s": -72.2,
+          "op_mae_s": 8.31
+        },
+        {
+          "held_out": "ws10_u123_morning",
+          "worker": "U123",
+          "clean_acc": 50.76,
+          "total_time_err_s": -57.2,
+          "op_mae_s": 12.27
+        },
+        {
+          "held_out": "ws10_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 61.64,
+          "total_time_err_s": -18.4,
+          "op_mae_s": 12.47
+        },
+        {
+          "held_out": "ws10_u124_morning",
+          "worker": "U124",
+          "clean_acc": 67.67,
+          "total_time_err_s": -1.4,
+          "op_mae_s": 10.57
+        }
+      ]
+    }
+  },
+  "ws20": {
+    "station": "ws20",
+    "cycles": [
+      "ws20_u124_afternoon",
+      "ws20_u124_morning"
+    ],
+    "loco_mean_pose_only": 27.12,
+    "loco_mean_pose_vmae": 33.08,
+    "loco_mean_dtw_vmae": 23.13,
+    "selected_mode": "pose+videomae",
+    "final_train_acc": 97.96,
+    "checkpoint": "models\\ws20_final_model.pt",
+    "folds": {
+      "pose_only": [
+        {
+          "held_out": "ws20_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 22.79,
+          "total_time_err_s": 12.8,
+          "op_mae_s": 30.31
+        },
+        {
+          "held_out": "ws20_u124_morning",
+          "worker": "U124",
+          "clean_acc": 31.46,
+          "total_time_err_s": 1.4,
+          "op_mae_s": 23.67
+        }
+      ],
+      "pose_vmae": [
+        {
+          "held_out": "ws20_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 22.46,
+          "total_time_err_s": 13.4,
+          "op_mae_s": 30.38
+        },
+        {
+          "held_out": "ws20_u124_morning",
+          "worker": "U124",
+          "clean_acc": 43.7,
+          "total_time_err_s": 1.2,
+          "op_mae_s": 15.6
+        }
+      ],
+      "dtw_vmae": [
+        {
+          "held_out": "ws20_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 17.06,
+          "total_time_err_s": -87.0,
+          "op_mae_s": 9.71
+        },
+        {
+          "held_out": "ws20_u124_morning",
+          "worker": "U124",
+          "clean_acc": 29.21,
+          "total_time_err_s": -40.6,
+          "op_mae_s": 6.69
+        }
+      ]
+    }
+  },
+  "ws30": {
+    "station": "ws30",
+    "cycles": [
+      "ws30_u124_afternoon",
+      "ws30_u124_morning",
+      "ws30_u127_afternoon"
+    ],
+    "loco_mean_pose_only": 53.3,
+    "loco_mean_pose_vmae": 46.89,
+    "loco_mean_dtw_vmae": 51.1,
+    "selected_mode": "pose_only",
+    "final_train_acc": 98.78,
+    "checkpoint": "models\\ws30_final_model.pt",
+    "folds": {
+      "pose_only": [
+        {
+          "held_out": "ws30_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 70.04,
+          "total_time_err_s": -4.6,
+          "op_mae_s": 7.66
+        },
+        {
+          "held_out": "ws30_u124_morning",
+          "worker": "U124",
+          "clean_acc": 36.11,
+          "total_time_err_s": 0.8,
+          "op_mae_s": 34.97
+        },
+        {
+          "held_out": "ws30_u127_afternoon",
+          "worker": "U127",
+          "clean_acc": 53.74,
+          "total_time_err_s": 0.2,
+          "op_mae_s": 21.9
+        }
+      ],
+      "pose_vmae": [
+        {
+          "held_out": "ws30_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 63.84,
+          "total_time_err_s": -4.8,
+          "op_mae_s": 11.46
+        },
+        {
+          "held_out": "ws30_u124_morning",
+          "worker": "U124",
+          "clean_acc": 41.72,
+          "total_time_err_s": -2.0,
+          "op_mae_s": 25.23
+        },
+        {
+          "held_out": "ws30_u127_afternoon",
+          "worker": "U127",
+          "clean_acc": 35.1,
+          "total_time_err_s": 8.2,
+          "op_mae_s": 32.88
+        }
+      ],
+      "dtw_vmae": [
+        {
+          "held_out": "ws30_u124_afternoon",
+          "worker": "U124",
+          "clean_acc": 50.7,
+          "total_time_err_s": -4.2,
+          "op_mae_s": 15.86
+        },
+        {
+          "held_out": "ws30_u124_morning",
+          "worker": "U124",
+          "clean_acc": 57.23,
+          "total_time_err_s": -33.2,
+          "op_mae_s": 17.7
+        },
+        {
+          "held_out": "ws30_u127_afternoon",
+          "worker": "U127",
+          "clean_acc": 45.36,
+          "total_time_err_s": -38.0,
+          "op_mae_s": 13.4
+        }
+      ]
+    }
+  }
+}

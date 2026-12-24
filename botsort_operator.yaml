@@ -1,0 +1,17 @@
+# Custom BoT-SORT config tuned for stationary-camera factory operator tracking
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.25
+track_buffer: 90
+match_thresh: 0.8
+fuse_score: True
+
+# Camera is stationary on a tripod/mount, so disable global motion compensation
+gmc_method: none
+
+# Enable detector-feature ReID to survive brief occlusions behind the car door
+proximity_thresh: 0.5
+appearance_thresh: 0.75
+with_reid: True
+model: auto

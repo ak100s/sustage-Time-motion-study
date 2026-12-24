@@ -1,0 +1,26 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Dataset videos & station folders (large binaries / raw data)
+sustAGE_Station*/
+*.avi
+*.mp4
+*.svo
+
+# Cached intermediate detections, embeddings, and per-run outputs
+outputs/
+*.pkl
+*.npy
+
+# Pretrained YOLO weights (auto-downloaded by ultralytics on first run)
+yolo11s-pose.pt
+yolov8*.pt
+yolo11*.pt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
